@@ -1,0 +1,16 @@
+
+flowchart TD
+    A[User types !ping / !quote / !usercount] --> B[Discord Gateway]
+    B --> C[discord.py Bot (bot.py)]
+    C --> D{Which command?}
+    D -->|!ping| E[Calculate latency]
+    E --> F[Send Pong + latency]
+    D -->|!quote| G[HTTP GET to Quotable API]
+    G --> H[Parse JSON]
+    H --> I[Send formatted quote]
+    D -->|!quote fallback| J[Read data/quotes.json]
+    J --> K[Send local quote]
+    D -->|!usercount| L[Read guild member_count]
+    L --> M[Send member count]
+    C --> N[Error Handling: on_command_error]
+    C --> O[Logging: before_invoke + on_command_completion -> logs/bot.log]

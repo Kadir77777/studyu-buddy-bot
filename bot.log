@@ -1,0 +1,7 @@
+2025-11-22 20:43:54,257 [WARNING] discord.client: PyNaCl is not installed, voice will NOT be supported
+2025-11-22 20:43:54,261 [INFO] discord.client: logging in using static token
+2025-11-22 20:43:55,110 [INFO] discord.gateway: Shard ID None has connected to Gateway (Session ID: 75e659bc4b5888a3928100bfe8b7f2c8).
+2025-11-22 20:43:57,145 [INFO] study-buddy-bot: Logged in as Study Buddy Bot#0205 (ID: 1441443505288249464)
+2025-11-22 20:45:00,403 [INFO] study-buddy-bot: Invoking quote by kadir04806 in #general (guild: studybot-development-server)
+2025-11-22 20:45:00,499 [ERROR] study-buddy-bot: QUOTE API error: HTTPSConnectionPool(host='api.quotable.io', port=443): Max retries exceeded with url: /random (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F5B893FB60>: Failed to resolve 'api.quotable.io' ([Errno 11002] getaddrinfo failed)"))
+2025-11-22 20:45:00,722 [INFO] study-buddy-bot: Completed quote for kadir04806 in #general
